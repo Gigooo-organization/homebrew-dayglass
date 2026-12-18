@@ -1,8 +1,8 @@
 class Dayglass < Formula
   desc "Local-first work-time evidence and reporting for macOS"
   homepage "https://github.com/Gigooo-organization/dayglass"
-  url "https://github.com/Gigooo-organization/dayglass/archive/refs/tags/v0.7.0.tar.gz"
-  sha256 "4a641fd47e9afea3e5d8fe546a2f76df57d86b1469aeca793fc9823697623115"
+  url "https://github.com/Gigooo-organization/dayglass/archive/refs/tags/v0.7.1.tar.gz"
+  sha256 "056d4509c0f8f40f6eb987b647833ddd66e987ff5f77fb770140379b99b8816c"
   license "MIT"
 
   depends_on arch: :arm64
